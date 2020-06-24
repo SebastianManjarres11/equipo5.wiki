@@ -1,9 +1,7 @@
 
-# Integrantes
+#Que es?
+``Es un aplicativo por el cual vamos a dar a conocer temas de cultura genreal con el objetivo de instruir a las personas 
+sobre estos temas de cultura general
 
 
-   <ol>
-    <li><a>Sebastian Manjarres</a></li>
-    <li><a>Miguel pinto</a></li>
-    <li><a>Juan rodriguez</a></li>
-   </ol>
+   
