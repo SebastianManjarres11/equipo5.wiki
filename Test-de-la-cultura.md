@@ -1,7 +1,7 @@
 
 
 Es un aplicativo por el cual vamos a dar a conocer temas de cultura general con el objetivo de instruir a las personas 
-sobre estos temas de cultura general
+sobre temas como: independencia de estados unidos, revolucion francesa y ilustración 
 
 # Integrantes
 <ol>
